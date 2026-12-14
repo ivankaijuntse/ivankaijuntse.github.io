@@ -1,0 +1,57 @@
+# Homepage maintenance notes
+
+Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
+[README.md](README.md) has the local server command.
+
+## Recent work
+
+Add the newest entry first. Record each action, its reason, affected files, checks
+and any remaining work. Keep the reference sections below current.
+
+- **2026-12-14** — Added `AGENTS.md`, `CLAUDE.md` and these notes, and expanded
+  `README.md` so future sessions have the same instructions and project context.
+  Checked both themes in Chrome at 320, 390 and 1100 pixels. Verified the Projects
+  anchor, keyboard order, source destination and navigation into a local copy of Arbor.
+  No site files changed.
+- **2026-12-14** — [PR #1](https://github.com/ivankaijuntse/ivankaijuntse.github.io/pull/1)
+  gave the homepage its own black `favicon.svg` and added `images/arbor.svg` to the
+  card in `index.html`. `style.css` aligns the image and title. Verified the two
+  distinct bookmarks in Chrome and checked the published assets.
+
+## Site map
+
+| File | What to look for |
+|---|---|
+| `index.html` | Site name linking home, navigation, Projects section, project card template, future section template and GitHub footer. |
+| `style.css` | Theme tokens on `:root`, system dark mode via `prefers-color-scheme`, shared `.wrap`, responsive grid and card interactions. |
+| `favicon.svg` | Solid black square used for the homepage tab and bookmarks. The owner chose this as a placeholder. |
+| `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
+| `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
+
+The homepage and [Arbor](https://ivankaijuntse.github.io/arbor/) share a domain but
+deploy from separate repositories. The card image is copied, so changing the app's
+inline SVG does not refresh the homepage. When the tree changes, compare it with the
+[Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
+the card asset as part of that work. Leave the homepage favicon independent.
+
+## Adding a project or section
+
+1. Copy the commented `article.card` inside `.card-grid`. Put the deployed URL on
+   `.card-link`, a short description in `.card-desc` and the repository URL on
+   the adjacent `.card-source`. The two links must be reachable separately by Tab.
+2. For a logo, use a local asset in `images/` beside the title in `.card-title`.
+   The current Arbor image is 32 × 32 pixels. Its empty alt avoids repeating the name.
+3. For a new section, match the nav fragment to the section's unique `id`. Reuse
+   `.section` and `.section-title`. Check the header and card grid for overflow
+   at 320 pixels and check contrast in both themes.
+
+## Local and live checks
+
+Serve from the repository root so `/favicon.svg` resolves. A local request to
+`/arbor/` will return 404 when only this repository is served. Check the link target
+locally and open the deployed app separately, or map `/arbor/` to an isolated checkout
+of Arbor in a temporary server. Keep that checkout out of this repository.
+
+After a merge, check GitHub Pages for the merged commit. Verify the homepage, changed
+CSS or SVG paths and the Arbor destination. A fresh profile helps distinguish a cached
+favicon from a broken link.

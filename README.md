@@ -1,3 +1,28 @@
-# ivankaijuntse.github.io
+# Ivan Kaijun Tse
 
-Personal home page. Edit `index.html` to add projects or sections; theme lives at the top of `style.css`.
+[Personal homepage](https://ivankaijuntse.github.io/) with links to projects and their
+source code. GitHub Pages serves the files on `main` directly.
+
+## Run locally
+
+From the repository root, run the following command and open
+[localhost:8000](http://localhost:8000/). On Windows, `py` also works in place of `python`.
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+No dependencies or build step are required for the site. The
+[Arbor app](https://github.com/ivankaijuntse/arbor) has its own repository.
+
+## Edit the site
+
+- Add projects or sections using the commented templates in [index.html](index.html).
+- Adjust colors, fonts and layout in [style.css](style.css).
+- Keep the [homepage favicon](favicon.svg) separate from the [Arbor card logo](images/arbor.svg).
+
+## Working with AI assistants
+
+[AGENTS.md](AGENTS.md) holds the shared Codex and Claude Code instructions.
+[CLAUDE.md](CLAUDE.md) imports them. Use [NOTES.md](NOTES.md) for design decisions,
+testing details and the record of each project action.
