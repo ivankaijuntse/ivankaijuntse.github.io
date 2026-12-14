@@ -20,6 +20,8 @@ No dependencies or build step are required for the site. The
 - Add projects or sections using the commented templates in [index.html](index.html).
 - Adjust colors, fonts and layout in [style.css](style.css).
 - Keep the [homepage favicon](favicon.svg) separate from the [Arbor card logo](images/arbor.svg).
+- Keep the homepage free of scripts. It shares a browser origin with Arbor, so its
+  content policy permits only local styles and images. Submit changes through a pull request.
 
 ## Working with AI assistants
 
