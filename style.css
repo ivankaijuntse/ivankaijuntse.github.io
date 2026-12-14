@@ -1,0 +1,142 @@
+/* ---------- Theme: change colors and fonts here ---------- */
+:root {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --text: #1f1f1c;
+  --muted: #6b6a64;
+  --border: #e6e3dc;
+  --accent: #2f6b4f;
+  --radius: 10px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --max-width: 880px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161614;
+    --surface: #1f1f1c;
+    --text: #ecebe6;
+    --muted: #a09f98;
+    --border: #33322e;
+    --accent: #7fc3a0;
+  }
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.6;
+}
+
+a { color: var(--accent); }
+
+.wrap {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 64px;
+}
+
+.site-name {
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.site-nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.site-nav a:hover { color: var(--text); }
+
+/* ---------- Sections (shared by every section) ---------- */
+.section {
+  padding: 48px 0;
+}
+
+.section-title {
+  margin: 0 0 20px;
+  font-size: 1.4rem;
+}
+
+/* ---------- Project cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.card-link {
+  flex: 1;
+  display: block;
+  padding: 20px 20px 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card-title {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.card-desc {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+.card-cta {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.card-source {
+  padding: 0 20px 16px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 0;
+  font-size: 0.9rem;
+}
+
+.site-footer a { color: var(--muted); }
