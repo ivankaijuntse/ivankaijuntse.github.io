@@ -8,6 +8,14 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-14** — Added a Content Security Policy to `index.html` and documented
+  the shared origin in the README and agent instructions. Verified both themes,
+  desktop and phone widths, keyboard order and Arbor navigation in Chrome.
+- **2026-12-14** — Verified HTTPS enforcement, secret scanning and push protection.
+  Enabled Dependabot alerts and GitHub's default CodeQL setup. No eligible languages
+  were detected, so setup alone provides no code analysis here. Verified the active
+  rules on `main` require a PR with zero approvals and block deletion and force pushes.
+
 - **2026-12-14** — Added `AGENTS.md`, `CLAUDE.md` and these notes, and expanded
   `README.md` so future sessions have the same instructions and project context.
   Checked both themes in Chrome at 320, 390 and 1100 pixels. Verified the Projects
@@ -46,6 +54,11 @@ the card asset as part of that work. Leave the homepage favicon independent.
    at 320 pixels and check contrast in both themes.
 
 ## Local and live checks
+
+Keep the CSP meta tag before styles and icons. The homepage allows same-origin
+styles and images, with no scripts, background connections, base URLs or form
+submissions. Normal links still work. A script on another page of this same origin
+could access Arbor's storage. This policy applies to the homepage alone.
 
 Serve from the repository root so `/favicon.svg` resolves. A local request to
 `/arbor/` will return 404 when only this repository is served. Check the link target

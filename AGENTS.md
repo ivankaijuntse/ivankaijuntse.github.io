@@ -11,6 +11,9 @@ Edit the root HTML, CSS and SVGs directly. Keep the site lightweight and preserv
 
 - Keep the navigation targets and section IDs in sync. Reuse the templates in
   `index.html`, the theme variables in `style.css` and the existing two-space indentation.
+- Keep the homepage script-free and retain the Content Security Policy before resource
+  links. The site shares an origin with Arbor. Treat changes to script permissions or
+  third-party resources as changes to the trust boundary for saved notes.
 - Keep project names visible. Put the project link and source link in separate anchors.
   Give decorative images beside the visible title an empty `alt` and explicit dimensions.
 - The site's `/favicon.svg` is a solid black square. `images/arbor.svg` is the tree
@@ -41,6 +44,9 @@ reverts, documentation edits and investigations that lead to a decision.
    credentials and full shared-space links out of these public files.
 
 ## Delivery
+
+- GitHub requires a pull request for `main` with zero required approvals. Force pushes
+  and deletion are blocked. Use GitHub's PR merge operation and verify the result.
 
 - Start from current `main`, preserve unrelated work, and keep the branch and pull
   request focused. Exclude local profiles, screenshots and scratch scripts.
