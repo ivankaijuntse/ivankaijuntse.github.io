@@ -8,6 +8,12 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-17** — Added Egg as a project card in `index.html` (link `/egg/`,
+  source `github.com/ivankaijuntse/egg`) with a new `images/egg.svg` card icon,
+  matching the Arbor card shape. The game itself lives in the egg repository;
+  its GitHub Pages site must be enabled there (branch `main`, root) for the
+  card link to resolve.
+
 - **2026-12-14** — Added a Content Security Policy to `index.html` and documented
   the shared origin in the README and agent instructions. Verified both themes,
   desktop and phone widths, keyboard order and Arbor navigation in Chrome.
@@ -34,13 +40,16 @@ and any remaining work. Keep the reference sections below current.
 | `style.css` | Theme tokens on `:root`, system dark mode via `prefers-color-scheme`, shared `.wrap`, responsive grid and card interactions. |
 | `favicon.svg` | Solid black square used for the homepage tab and bookmarks. The owner chose this as a placeholder. |
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
+| `images/egg.svg` | Egg on the game's map green, for the Egg card. Keep in sync with the egg game's look. |
 | `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
 
-The homepage and [Arbor](https://ivankaijuntse.github.io/arbor/) share a domain but
-deploy from separate repositories. The card image is copied, so changing the app's
-inline SVG does not refresh the homepage. When the tree changes, compare it with the
+The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/) and
+[Egg](https://ivankaijuntse.github.io/egg/) share a domain but deploy from
+separate repositories. The card images are copied, so changing an app's inline
+SVG does not refresh the homepage. When the tree changes, compare it with the
 [Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
 the card asset as part of that work. Leave the homepage favicon independent.
+Current project cards: Arbor, then Egg.
 
 ## Adding a project or section
 
