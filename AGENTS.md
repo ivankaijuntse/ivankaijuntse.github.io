@@ -16,7 +16,8 @@ Edit the root HTML, CSS and SVGs directly. Keep the site lightweight and preserv
   third-party resources as changes to the trust boundary for saved notes.
 - Keep project names visible. Put the project link and source link in separate anchors.
   Give decorative images beside the visible title an empty `alt` and explicit dimensions.
-- The site's `/favicon.svg` is a solid black square. `images/arbor.svg` is the tree
+- The site's `/favicon.svg` is a green monogram ("IT"). `404.html` is the
+  custom not-found page. `images/arbor.svg` is the tree
   for the Arbor card and `images/egg.svg` is the egg for the Egg card. The actual
   apps live in their own repositories — Arbor at `/arbor/`
   ([repo](https://github.com/ivankaijuntse/arbor)) and the Egg station-defense

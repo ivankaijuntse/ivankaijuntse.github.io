@@ -8,6 +8,14 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-18** — Shipped the prepared Codex-list homepage improvements,
+  reconciled with current `main` (Egg card kept): monogram `favicon.svg`,
+  intro/About section and Writing placeholder in `index.html`, Arbor card
+  Open Graph/Twitter meta (no preview image: the connector snapshot
+  cannot push binary files, so `images/arbor-preview.png` stayed local), skip link
+  and focus-visible styles in `style.css`, custom `404.html`. The prepared
+  link-check workflow (`.github/workflows/links.yml`) was not shipped: the
+  GitHub connector cannot push workflow files.
 - **2026-12-17** — Added Egg as a project card in `index.html` (link `/egg/`,
   source `github.com/ivankaijuntse/egg`) with a new `images/egg.svg` card icon,
   matching the Arbor card shape. The game itself lives in the egg repository;
