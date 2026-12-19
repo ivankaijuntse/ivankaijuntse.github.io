@@ -15,6 +15,16 @@ python -m http.server 8000 --bind 127.0.0.1
 No dependencies or build step are required for the site. The
 [Arbor app](https://github.com/ivankaijuntse/arbor) has its own repository.
 
+## Check links and HTML
+
+```sh
+node scripts/check-site.mjs           # also fetches live app/source links
+node scripts/check-site.mjs --offline # local checks only
+```
+
+This verifies the pages' doctype, title, viewport and CSP meta, that the
+site stays script-free, image `alt`s, in-page anchors and local targets.
+
 ## Edit the site
 
 - Add projects or sections using the commented templates in [index.html](index.html).
