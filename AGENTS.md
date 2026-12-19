@@ -31,12 +31,13 @@ fetches): it checks `index.html`/`404.html` for doctype, title, viewport
 and CSP meta, no `<script>`, image `alt`s, in-page anchors and local
 targets, and fetches the live app/source links. The script is CI/local
 tooling only; the site itself stays script-free. Its workflow
-(`.github/workflows/links.yml`, check name **Link and HTML check**) is
-prepared but not yet in the repo: agent tokens get 403 pushing workflow
-files, so the owner must add that file (exact content in the PR that added
-the script) and can then require `Link and HTML check` in the
-`Protect published main` ruleset, which as of 2026-12-18 requires only a
-PR (0 approvals) and blocks deletion/force pushes.
+(`.github/workflows/links.yml`, check name **Link and HTML check**) runs
+on pull requests and manual dispatch (added 2026-12-18 after workflow
+permissions were granted to agent tokens; content as prepared in the PR
+that added the script). The `Protect published main` ruleset requires
+only a PR (0 approvals) and blocks deletion/force pushes as of
+2026-12-18; requiring `Link and HTML check` there remains an owner
+option.
 Serve the repository root over HTTP as described in the README. Check desktop and phone
 widths, both system color schemes, keyboard navigation and visible focus. Verify image
 requests, section anchors, project destinations and source URLs. Check the browser console.
