@@ -24,6 +24,8 @@ node scripts/check-site.mjs --offline # local checks only
 
 This verifies the pages' doctype, title, viewport and CSP meta, that the
 site stays script-free, image `alt`s, in-page anchors and local targets.
+CI runs the same check on pull requests via
+`.github/workflows/links.yml` (check name `Link and HTML check`).
 
 ## Edit the site
 
