@@ -110,3 +110,5 @@ of Arbor in a temporary server. Keep that checkout out of this repository.
 After a merge, check GitHub Pages for the merged commit. Verify the homepage, changed
 CSS or SVG paths and the Arbor destination. A fresh profile helps distinguish a cached
 favicon from a broken link.
+
+- **2026-12-19** — Logo concepts batch 3 (symbolic/illustrative, board #108): three SVGs + preview + rationale in `logo-proposals/batch-3-symbolic/` (branching canopy, roots and branches, seedling egg), site palette, live favicon unchanged pending owner pick. SVGs XML-validated; no site files changed.
