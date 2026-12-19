@@ -8,6 +8,14 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-18** — Added `.github/workflows/links.yml` (check name
+  `Link and HTML check`, pull_request + workflow_dispatch, read-only
+  permissions, pinned actions) running `node scripts/check-site.mjs`,
+  using the exact content prepared in the script PR, after workflow
+  permissions were granted to agent tokens. Context updated in
+  AGENTS.md/README.md/NOTES.md. Requiring the check in the
+  `Protect published main` ruleset remains an owner option.
+
 - **2026-12-18** — Link/HTML check script (`scripts/check-site.mjs`,
   dependency-free Node; `--offline` skips live fetches): checks
   `index.html`/`404.html` doctype, title, viewport/CSP meta, no
@@ -65,7 +73,8 @@ and any remaining work. Keep the reference sections below current.
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
 | `images/egg.svg` | Egg on the game's map green, for the Egg card. Keep in sync with the egg game's look. |
 | `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
-| `scripts/check-site.mjs` | Link/HTML check (tooling only, not loaded by the site). Workflow file pending owner push; see Recent work. |
+| `scripts/check-site.mjs` | Link/HTML check (tooling only, not loaded by the site), run by `.github/workflows/links.yml` on PRs. |
+| `.github/workflows/links.yml` | CI: `Link and HTML check` job running the check script on pull requests and manual dispatch. |
 
 The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/) and
 [Egg](https://ivankaijuntse.github.io/egg/) share a domain but deploy from
