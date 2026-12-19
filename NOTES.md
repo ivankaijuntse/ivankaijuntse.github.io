@@ -121,3 +121,9 @@ favicon from a broken link.
   font stacks and should be outlined before adoption. Checked: SVG XML
   parses, `node scripts/check-site.mjs --offline` passes. Remove the losing
   batches once a logo is picked.
+
+- **2026-12-19** — Added three minimal geometric/monogram homepage logo
+  concepts under `logo-proposals/batch-1-builder-1/` (branching I, IT bars,
+  orbit node; SVG + `preview.svg` contact sheet + rationale README) for owner
+  selection (agent-board #106). Live `favicon.svg` unchanged pending pick.
+  Checked: SVG XML parses; no site files changed, so link check unaffected.
