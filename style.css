@@ -55,9 +55,17 @@ a { color: var(--accent); }
 }
 
 .site-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   color: var(--text);
   font-weight: 600;
   text-decoration: none;
+}
+
+.site-logo {
+  display: block;
+  border-radius: 7px;
 }
 
 .site-nav {

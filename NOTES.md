@@ -8,6 +8,17 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-19** — Implemented the owner-picked logo B3-02 "roots and
+  branches" (agent-board #125) as the live logo: `favicon.svg` now carries
+  the exact batch-3 artwork (plus an SVG `<title>`), the header site name in
+  `index.html` shows it at 32 × 32 beside the name (`.site-logo` in
+  `style.css`), and all `logo-proposals/` batches were removed. The single
+  SVG (`sizes="any"`) derives the 16/32/48 favicon sizes; at 16px the
+  canopy dots, ground line and roots still read, though the finest inner
+  twigs merge. Checked: favicon geometry byte-identical to the picked
+  proposal apart from the title; CI `Link and HTML check` on the PR.
+  Live-site verification pending merge (integrator review/merge).
+
 - **2026-12-18** — Added `.github/workflows/links.yml` (check name
   `Link and HTML check`, pull_request + workflow_dispatch, read-only
   permissions, pinned actions) running `node scripts/check-site.mjs`,
@@ -69,7 +80,7 @@ and any remaining work. Keep the reference sections below current.
 |---|---|
 | `index.html` | Site name linking home, navigation, Projects section, project card template, future section template and GitHub footer. |
 | `style.css` | Theme tokens on `:root`, system dark mode via `prefers-color-scheme`, shared `.wrap`, responsive grid and card interactions. |
-| `favicon.svg` | Solid black square used for the homepage tab and bookmarks. The owner chose this as a placeholder. |
+| `favicon.svg` | Owner-picked B3-02 "roots and branches" logo (2026-12-19): branches above a ground line mirrored by roots below, on cream. Used for the tab/bookmarks and at 32 × 32 in the header. |
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
 | `images/egg.svg` | Egg on the game's map green, for the Egg card. Keep in sync with the egg game's look. |
 | `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
@@ -111,7 +122,7 @@ After a merge, check GitHub Pages for the merged commit. Verify the homepage, ch
 CSS or SVG paths and the Arbor destination. A fresh profile helps distinguish a cached
 favicon from a broken link.
 
-## Logo proposals (batch 2, typographic)
+## Logo proposals (resolved 2026-12-19: B3-02 picked, proposals removed)
 
 - **2026-12-19** — Added `logo-proposals/batch-2-typographic/` (three SVG
   wordmark concepts: editorial serif, lowercase ikt geometric, I K T grid,
