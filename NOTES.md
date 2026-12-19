@@ -8,6 +8,21 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-18** — Link/HTML check script (`scripts/check-site.mjs`,
+  dependency-free Node; `--offline` skips live fetches): checks
+  `index.html`/`404.html` doctype, title, viewport/CSP meta, no
+  `<script>`, image `alt`s, anchors, local targets, and fetches live
+  `/arbor/`, `/egg/` and source links (5 live links OK at landing;
+  a broken-anchor copy fails as expected). The matching workflow
+  `.github/workflows/links.yml` (check name `Link and HTML check`) is
+  **not** in this change: pushing workflow files with the agent token
+  returns 403 (verified 2026-12-18 on a throwaway branch, since deleted),
+  so the owner must add the file — exact content is in the PR description
+  that added the script. Ruleset verified the same day:
+  `Protect published main` (id 29515613) requires a PR (0 approvals) and
+  blocks deletion/force pushes, with no required status checks; after the
+  workflow lands, the owner can require `Link and HTML check` there.
+
 - **2026-12-18** — Shipped the prepared Codex-list homepage improvements,
   reconciled with current `main` (Egg card kept): monogram `favicon.svg`,
   intro/About section and Writing placeholder in `index.html`, Arbor card
@@ -50,6 +65,7 @@ and any remaining work. Keep the reference sections below current.
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
 | `images/egg.svg` | Egg on the game's map green, for the Egg card. Keep in sync with the egg game's look. |
 | `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
+| `scripts/check-site.mjs` | Link/HTML check (tooling only, not loaded by the site). Workflow file pending owner push; see Recent work. |
 
 The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/) and
 [Egg](https://ivankaijuntse.github.io/egg/) share a domain but deploy from
