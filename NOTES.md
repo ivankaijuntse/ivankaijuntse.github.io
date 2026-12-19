@@ -111,4 +111,21 @@ After a merge, check GitHub Pages for the merged commit. Verify the homepage, ch
 CSS or SVG paths and the Arbor destination. A fresh profile helps distinguish a cached
 favicon from a broken link.
 
+## Logo proposals (batch 2, typographic)
+
+- **2026-12-19** — Added `logo-proposals/batch-2-typographic/` (three SVG
+  wordmark concepts: editorial serif, lowercase ikt geometric, I K T grid,
+  plus `preview.html` and a rationale README) as proposals for owner
+  selection. No live logo, favicon, or existing file changed. SVGs carry
+  dark-scheme variants using the site tokens; concepts 1 and 3 use generic
+  font stacks and should be outlined before adoption. Checked: SVG XML
+  parses, `node scripts/check-site.mjs --offline` passes. Remove the losing
+  batches once a logo is picked.
+
+- **2026-12-19** — Added three minimal geometric/monogram homepage logo
+  concepts under `logo-proposals/batch-1-builder-1/` (branching I, IT bars,
+  orbit node; SVG + `preview.svg` contact sheet + rationale README) for owner
+  selection (agent-board #106). Live `favicon.svg` unchanged pending pick.
+  Checked: SVG XML parses; no site files changed, so link check unaffected.
+
 - **2026-12-19** — Logo concepts batch 3 (symbolic/illustrative, board #108): three SVGs + preview + rationale in `logo-proposals/batch-3-symbolic/` (branching canopy, roots and branches, seedling egg), site palette, live favicon unchanged pending owner pick. SVGs XML-validated; no site files changed.
