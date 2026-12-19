@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-labelledby="title desc">
+  <title id="title">ikt — lowercase geometric monogram</title>
+  <desc id="desc">Concept 2: lowercase ikt drawn as geometric strokes with a green dot on the i, over the full name letterspaced.</desc>
+  <style>
+    .stroke { stroke: #1f1f1c; }
+    .muted { fill: #6b6a64; }
+    .dot { fill: #2f6b4f; }
+    @media (prefers-color-scheme: dark) {
+      .stroke { stroke: #ecebe6; }
+      .muted { fill: #a09f98; }
+      .dot { fill: #7fc3a0; }
+    }
+  </style>
+  <g class="stroke" fill="none" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- i -->
+    <line x1="262" y1="74" x2="262" y2="148"/>
+    <!-- k -->
+    <line x1="322" y1="40" x2="322" y2="148"/>
+    <polyline points="380,74 334,110 386,148"/>
+    <!-- t -->
+    <path d="M 436 40 L 436 132 Q 436 150 456 150"/>
+    <line x1="410" y1="80" x2="462" y2="80"/>
+  </g>
+  <circle class="dot" cx="262" cy="40" r="12"/>
+  <text class="muted" x="360" y="208" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="23" font-weight="600" letter-spacing="7">IVAN KAIJUN TSE</text>
+</svg>

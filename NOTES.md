@@ -110,3 +110,14 @@ of Arbor in a temporary server. Keep that checkout out of this repository.
 After a merge, check GitHub Pages for the merged commit. Verify the homepage, changed
 CSS or SVG paths and the Arbor destination. A fresh profile helps distinguish a cached
 favicon from a broken link.
+
+## Logo proposals (batch 2, typographic)
+
+- **2026-12-19** — Added `logo-proposals/batch-2-typographic/` (three SVG
+  wordmark concepts: editorial serif, lowercase ikt geometric, I K T grid,
+  plus `preview.html` and a rationale README) as proposals for owner
+  selection. No live logo, favicon, or existing file changed. SVGs carry
+  dark-scheme variants using the site tokens; concepts 1 and 3 use generic
+  font stacks and should be outlined before adoption. Checked: SVG XML
+  parses, `node scripts/check-site.mjs --offline` passes. Remove the losing
+  batches once a logo is picked.
