@@ -8,6 +8,15 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-22** — Split the homepage projects into two sections
+  (agent-board #283): Arbor stays in Projects; Egg and War moved to a new
+  Projects+ section (`#projects-plus`, with a matching nav link) carrying
+  the owner's description verbatim. Card links/descriptions unchanged;
+  added a `.section-desc` rule in `style.css` for the section
+  description. Checked with `node scripts/check-site.mjs` and CI
+  `Link and HTML check` on the PR; live verification pending merge
+  (integrator review/merge).
+
 - **2026-12-22** — Reframed Arbor on the homepage (agent-board #271) as
   notes visualization and connection, removing the old subject-area wording
   from the Arbor card description and the Open Graph description in
@@ -107,7 +116,7 @@ and any remaining work. Keep the reference sections below current.
 
 | File | What to look for |
 |---|---|
-| `index.html` | Site name linking home, navigation, Projects section, project card template, future section template and GitHub footer. |
+| `index.html` | Site name linking home, navigation, Projects and Projects+ sections, project card template, future section template and GitHub footer. |
 | `style.css` | Theme tokens on `:root`, system dark mode via `prefers-color-scheme`, shared `.wrap`, responsive grid and card interactions. |
 | `favicon.svg` | Owner-picked B3-02 "roots and branches" logo (2026-12-19): branches above a ground line mirrored by roots below, on cream. Used for the tab/bookmarks and at 32 × 32 in the header. |
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
@@ -124,7 +133,7 @@ separate repositories. The card images are copied, so changing an app's inline
 SVG does not refresh the homepage. When the tree changes, compare it with the
 [Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
 the card asset as part of that work. Leave the homepage favicon independent.
-Current project cards: Arbor, Egg, then War.
+Current project cards: Arbor in Projects; Egg, then War in Projects+.
 
 ## Adding a project or section
 
