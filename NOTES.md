@@ -8,6 +8,14 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-21** — Added War as a project card in `index.html` (link `/war/`,
+  source `github.com/ivankaijuntse/war`) with a new `images/war.svg` castle
+  card icon, matching the Arbor/Egg card shape. Miners earn gold, gold buys
+  soldiers with progressing weapons to attack the enemy castle, and people
+  are upgradeable. The game itself lives in the war repository; its GitHub
+  Pages site was verified live (HTTP 200) before adding the card. Checked
+  with `node scripts/check-site.mjs` (live links included).
+
 - **2026-12-19** — Implemented the owner-picked logo B3-02 "roots and
   branches" (agent-board #125) as the live logo: `favicon.svg` now carries
   the exact batch-3 artwork (plus an SVG `<title>`), the header site name in
@@ -83,17 +91,19 @@ and any remaining work. Keep the reference sections below current.
 | `favicon.svg` | Owner-picked B3-02 "roots and branches" logo (2026-12-19): branches above a ground line mirrored by roots below, on cream. Used for the tab/bookmarks and at 32 × 32 in the header. |
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
 | `images/egg.svg` | Egg on the game's map green, for the Egg card. Keep in sync with the egg game's look. |
+| `images/war.svg` | Castle with a red flag on slate, for the War card. Keep in sync with the war game's look. |
 | `.nojekyll` | Keeps the static files served directly by GitHub Pages. |
 | `scripts/check-site.mjs` | Link/HTML check (tooling only, not loaded by the site), run by `.github/workflows/links.yml` on PRs. |
 | `.github/workflows/links.yml` | CI: `Link and HTML check` job running the check script on pull requests and manual dispatch. |
 
-The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/) and
-[Egg](https://ivankaijuntse.github.io/egg/) share a domain but deploy from
+The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/),
+[Egg](https://ivankaijuntse.github.io/egg/) and
+[War](https://ivankaijuntse.github.io/war/) share a domain but deploy from
 separate repositories. The card images are copied, so changing an app's inline
 SVG does not refresh the homepage. When the tree changes, compare it with the
 [Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
 the card asset as part of that work. Leave the homepage favicon independent.
-Current project cards: Arbor, then Egg.
+Current project cards: Arbor, Egg, then War.
 
 ## Adding a project or section
 
