@@ -8,6 +8,17 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-22** — Reframed Arbor on the homepage (agent-board #271) as
+  notes visualization and connection, removing the old subject-area wording
+  from the Arbor card description and the Open Graph description in
+  `index.html` (copy only; layout and projects unchanged). Based on
+  `main` after the intro-block/writing-section removal (agent-board #258,
+  homepage PR #13) landed, so no rebase against it is needed. Audited the
+  whole repository: those were the only matches for the old term. Checked
+  with `node scripts/check-site.mjs` and a repository-wide grep (no
+  matches after the change). Live-site verification pending merge
+  (integrator review/merge).
+
 - **2026-12-22** — Removed the intro block ("Ivan Kaijun Tse / I build
   small, local-first tools for thinking...") and the entire Writing
   section from `index.html`, along with the About and Writing nav links
