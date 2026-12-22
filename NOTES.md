@@ -8,6 +8,15 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-22** — Set the homepage project card descriptions verbatim
+  (agent-board #284, after #283 merged): Arbor "A notes app which
+  visualizes connections between different notes.", Egg "A tower
+  defense game.", War "A deployment-based strategy game." Copy only in
+  `index.html`; no other copy or layout changes. Checked by exact-text
+  assertion on all three descriptions; CI `Link and HTML check` on the
+  PR (local check script not run); live verification pending merge
+  (integrator review/merge).
+
 - **2026-12-22** — Split the homepage projects into two sections
   (agent-board #283): Arbor stays in Projects; Egg and War moved to a new
   Projects+ section (`#projects-plus`, with a matching nav link) carrying
@@ -133,7 +142,9 @@ separate repositories. The card images are copied, so changing an app's inline
 SVG does not refresh the homepage. When the tree changes, compare it with the
 [Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
 the card asset as part of that work. Leave the homepage favicon independent.
-Current project cards: Arbor in Projects; Egg, then War in Projects+.
+Current project cards: Arbor in Projects ("A notes app which visualizes
+connections between different notes."); Egg ("A tower defense game."), then
+War ("A deployment-based strategy game.") in Projects+.
 
 ## Adding a project or section
 
