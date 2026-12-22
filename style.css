@@ -152,7 +152,7 @@ a { color: var(--accent); }
 
 .site-footer a { color: var(--muted); }
 
-/* ---------- Accessibility, intro, previews ---------- */
+/* ---------- Accessibility, previews ---------- */
 .skip-link {
   position: absolute;
   left: -9999px;
@@ -168,10 +168,6 @@ a:focus-visible, .card-link:focus-visible {
   outline-offset: 3px;
   border-radius: 4px;
 }
-.intro { padding-bottom: 8px; }
-.intro-title { font-size: 2rem; margin: 0 0 8px; }
-.intro p { max-width: 60ch; color: var(--muted); margin: 0; }
-.muted { color: var(--muted); }
 .card-preview {
   width: 100%;
   height: auto;

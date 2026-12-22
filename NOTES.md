@@ -8,6 +8,16 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-22** — Removed the intro block ("Ivan Kaijun Tse / I build
+  small, local-first tools for thinking...") and the entire Writing
+  section from `index.html`, along with the About and Writing nav links
+  in the header (About pointed at the removed intro). Removed the
+  now-dead `.intro`, `.intro-title`, `.intro p` and `.muted` rules from
+  `style.css`. Arbor/Egg/War project cards and the rest of the layout
+  are unchanged. Checked with `node scripts/check-site.mjs --offline`
+  locally and CI `Link and HTML check` on the PR; live verification
+  pending merge (integrator review/merge, agent-board #258).
+
 - **2026-12-21** — Added War as a project card in `index.html` (link `/war/`,
   source `github.com/ivankaijuntse/war`) with a new `images/war.svg` castle
   card icon, matching the Arbor/Egg card shape. Miners earn gold, gold buys
