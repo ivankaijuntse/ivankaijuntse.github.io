@@ -19,10 +19,13 @@ Edit the root HTML, CSS and SVGs directly. Keep the site lightweight and preserv
 - The site's `/favicon.svg` is the owner-picked B3-02 "roots and branches"
 logo (also shown at 32 × 32 in the header). `404.html` is the
   custom not-found page. `images/arbor.svg` is the tree
-  for the Arbor card and `images/egg.svg` is the egg for the Egg card. The actual
+  for the Arbor card, `images/egg.svg` is the egg for the Egg card and
+  `images/war.svg` is the castle for the War card. The actual
   apps live in their own repositories — Arbor at `/arbor/`
-  ([repo](https://github.com/ivankaijuntse/arbor)) and the Egg station-defense
-  game at `/egg/` ([repo](https://github.com/ivankaijuntse/egg)). Make app
+  ([repo](https://github.com/ivankaijuntse/arbor)), the Egg station-defense
+  game at `/egg/` ([repo](https://github.com/ivankaijuntse/egg)) and the War
+  castle battle game at `/war/` ([repo](https://github.com/ivankaijuntse/war)).
+  Make app
   changes there; this repo only lists them as project cards.
 
 ## Verification
