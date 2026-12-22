@@ -90,6 +90,11 @@ a { color: var(--accent); }
   font-size: 1.4rem;
 }
 
+.section-desc {
+  margin: -8px 0 20px;
+  color: var(--muted);
+}
+
 /* ---------- Project cards ---------- */
 .card-grid {
   display: grid;
