@@ -1,7 +1,10 @@
 # Ivan Kaijun Tse
 
-[Personal homepage](https://ivankaijuntse.github.io/) with links to projects and their
-source code. GitHub Pages serves the files on `main` directly.
+Hi! I make small projects as I learn more about this space :) Check them out on my github.io page!
+
+Homepage: https://ivankaijuntse.github.io/
+
+GitHub Pages serves the files on `main` directly.
 
 ## Run locally
 
