@@ -8,6 +8,19 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-23** — README rewritten for outside readers (board #351,
+  owner dispatch): `README.md` now leads with the owner's bio
+  (unchanged), the live homepage link, what is on the site (Arbor
+  under Projects; Egg and War under Projects+, descriptions matching
+  the site cards), status/tech, and the local-run command. The
+  previous README is preserved verbatim (headings demoted one level)
+  in the appendix at the end of this file, including the link/HTML
+  check commands, site-editing rules, and AI-assistant pointers, so
+  no operational content was lost. No site files changed. Checked:
+  live homepage opened and serving the current cards;
+  `node scripts/check-site.mjs` run locally (see PR); CI
+  `Link and HTML check` on the PR.
+
 - **2026-12-22** — README intro now mirrors the owner's GitHub profile
   bio verbatim, with a clear link to the homepage
   (https://ivankaijuntse.github.io/) directly under it
@@ -206,3 +219,57 @@ favicon from a broken link.
 ## Google Search Console verification (2026-12-23)
 
 - **2026-12-23** — Added `googleff4170087684406b.html` at the repo root (agent-board #339) with the exact single-line content `google-site-verification: googleff4170087684406b.html` for Google Search Console URL-prefix verification (needed for Google OAuth brand verification). **Do not remove or edit this file**: verification persists only while it is served verbatim at https://ivankaijuntse.github.io/googleff4170087684406b.html. Checked by exact byte readback on the PR branch; CI `Link and HTML check` on the PR; live URL verification pending merge (integrator review/merge).
+
+
+## Appendix: maintainer instructions (moved from README.md, 2026-12-23, board #351)
+
+The text below is the previous `README.md` preserved verbatim (headings
+demoted one level) when the README was rewritten for outside readers.
+It remains the reference for running the site locally, checking links
+and HTML, editing the site, and working with AI assistants.
+
+## Ivan Kaijun Tse
+
+Hi! I make small projects as I learn more about this space :) Check them out on my github.io page!
+
+Homepage: https://ivankaijuntse.github.io/
+
+GitHub Pages serves the files on `main` directly.
+
+### Run locally
+
+From the repository root, run the following command and open
+[localhost:8000](http://localhost:8000/). On Windows, `py` also works in place of `python`.
+
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+No dependencies or build step are required for the site. The
+[Arbor app](https://github.com/ivankaijuntse/arbor) has its own repository.
+
+### Check links and HTML
+
+```sh
+node scripts/check-site.mjs           # also fetches live app/source links
+node scripts/check-site.mjs --offline # local checks only
+```
+
+This verifies the pages' doctype, title, viewport and CSP meta, that the
+site stays script-free, image `alt`s, in-page anchors and local targets.
+CI runs the same check on pull requests via
+`.github/workflows/links.yml` (check name `Link and HTML check`).
+
+### Edit the site
+
+- Add projects or sections using the commented templates in [index.html](index.html).
+- Adjust colors, fonts and layout in [style.css](style.css).
+- Keep the [homepage favicon](favicon.svg) separate from the [Arbor card logo](images/arbor.svg).
+- Keep the homepage free of scripts. It shares a browser origin with Arbor, so its
+  content policy permits only local styles and images. Submit changes through a pull request.
+
+### Working with AI assistants
+
+[AGENTS.md](AGENTS.md) holds the shared Codex and Claude Code instructions.
+[CLAUDE.md](CLAUDE.md) imports them. Use [NOTES.md](NOTES.md) for design decisions,
+testing details and the record of each project action.
