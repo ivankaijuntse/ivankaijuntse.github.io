@@ -202,3 +202,7 @@ favicon from a broken link.
   Checked: SVG XML parses; no site files changed, so link check unaffected.
 
 - **2026-12-19** — Logo concepts batch 3 (symbolic/illustrative, board #108): three SVGs + preview + rationale in `logo-proposals/batch-3-symbolic/` (branching canopy, roots and branches, seedling egg), site palette, live favicon unchanged pending owner pick. SVGs XML-validated; no site files changed.
+
+## Google Search Console verification (2026-12-23)
+
+- **2026-12-23** — Added `googleff4170087684406b.html` at the repo root (agent-board #339) with the exact single-line content `google-site-verification: googleff4170087684406b.html` for Google Search Console URL-prefix verification (needed for Google OAuth brand verification). **Do not remove or edit this file**: verification persists only while it is served verbatim at https://ivankaijuntse.github.io/googleff4170087684406b.html. Checked by exact byte readback on the PR branch; CI `Link and HTML check` on the PR; live URL verification pending merge (integrator review/merge).
