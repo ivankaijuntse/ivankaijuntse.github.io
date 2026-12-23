@@ -8,6 +8,17 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-22** — README intro now mirrors the owner's GitHub profile
+  bio verbatim, with a clear link to the homepage
+  (https://ivankaijuntse.github.io/) directly under it
+  (agent-board #324). The run/check/edit/assistant sections below the
+  intro are preserved unchanged; only the old intro sentence was
+  replaced. Bio fetched from the public GitHub profile at edit time;
+  if the profile bio changes, update the README intro to match.
+  Checked by exact-text assertion of the bio and homepage link in
+  the README; CI `Link and HTML check` on the PR; live verification
+  pending merge (integrator review/merge).
+
 - **2026-12-22** — Set the homepage project card descriptions verbatim
   (agent-board #284, after #283 merged): Arbor "A notes app which
   visualizes connections between different notes.", Egg "A tower
