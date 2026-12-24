@@ -8,6 +8,19 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-23** — Added Chronic Disease Index as a project card in
+  `index.html` under Projects (not Projects+; agent-board #389, owner
+  dispatch): link `/chronic-disease-index/`, description "Interactive
+  visualizations of chronic-disease death composition vs development
+  indicators.", source link to the chronic-disease-index repo, no card
+  icon. Existing Arbor/Egg/War cards and descriptions unchanged.
+  `README.md` Projects list and the `AGENTS.md`/site-map reference
+  sections updated to match. Checked: live
+  https://ivankaijuntse.github.io/chronic-disease-index/ opened and
+  serving; `node scripts/check-site.mjs` run locally (see PR); CI
+  `Link and HTML check` on the PR; live homepage verification pending
+  merge (integrator review/merge).
+
 - **2026-12-23** — README rewritten for outside readers (board #351,
   owner dispatch): `README.md` now leads with the owner's bio
   (unchanged), the live homepage link, what is on the site (Arbor
@@ -160,15 +173,18 @@ and any remaining work. Keep the reference sections below current.
 | `.github/workflows/links.yml` | CI: `Link and HTML check` job running the check script on pull requests and manual dispatch. |
 
 The homepage, [Arbor](https://ivankaijuntse.github.io/arbor/),
+[Chronic Disease Index](https://ivankaijuntse.github.io/chronic-disease-index/),
 [Egg](https://ivankaijuntse.github.io/egg/) and
 [War](https://ivankaijuntse.github.io/war/) share a domain but deploy from
 separate repositories. The card images are copied, so changing an app's inline
 SVG does not refresh the homepage. When the tree changes, compare it with the
 [Arbor source](https://github.com/ivankaijuntse/arbor/blob/main/index.html) and update
 the card asset as part of that work. Leave the homepage favicon independent.
-Current project cards: Arbor in Projects ("A notes app which visualizes
-connections between different notes."); Egg ("A tower defense game."), then
-War ("A deployment-based strategy game.") in Projects+.
+Current project cards: Arbor ("A notes app which visualizes
+connections between different notes.") and Chronic Disease Index
+("Interactive visualizations of chronic-disease death composition vs
+development indicators.", no card icon) in Projects; Egg ("A tower defense
+game."), then War ("A deployment-based strategy game.") in Projects+.
 
 ## Adding a project or section
 

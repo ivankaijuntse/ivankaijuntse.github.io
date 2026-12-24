@@ -22,7 +22,10 @@ logo (also shown at 32 × 32 in the header). `404.html` is the
   for the Arbor card, `images/egg.svg` is the egg for the Egg card and
   `images/war.svg` is the castle for the War card. The actual
   apps live in their own repositories — Arbor at `/arbor/`
-  ([repo](https://github.com/ivankaijuntse/arbor)), the Egg station-defense
+  ([repo](https://github.com/ivankaijuntse/arbor)), Chronic Disease Index at
+  `/chronic-disease-index/`
+  ([repo](https://github.com/ivankaijuntse/chronic-disease-index); its card
+  has no icon), the Egg station-defense
   game at `/egg/` ([repo](https://github.com/ivankaijuntse/egg)) and the War
   castle battle game at `/war/` ([repo](https://github.com/ivankaijuntse/war)).
   Make app

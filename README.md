@@ -15,6 +15,9 @@ runs in the browser.
 - **[Arbor](https://ivankaijuntse.github.io/arbor/)** — a notes app
   which visualizes connections between different notes.
   ([Source](https://github.com/ivankaijuntse/arbor))
+- **[Chronic Disease Index](https://ivankaijuntse.github.io/chronic-disease-index/)** — interactive
+  visualizations of chronic-disease death composition vs development
+  indicators. ([Source](https://github.com/ivankaijuntse/chronic-disease-index))
 
 ### Projects+
 
