@@ -37,7 +37,9 @@ for (const file of ['index.html', '404.html']) {
 
   const ids = new Set([...live.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
   for (const [, url] of live.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
-    if (url.startsWith('#')) {
+    if (url.startsWith('mailto:')) {
+      // Contact links are not local files or fetchable live links.
+    } else if (url.startsWith('#')) {
       if (!ids.has(url.slice(1))) fail(`anchor ${url} has no matching id`);
     } else if (/^https?:\/\//.test(url)) {
       liveUrls.add(url);
