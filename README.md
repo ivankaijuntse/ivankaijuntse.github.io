@@ -4,6 +4,8 @@ Hi! I make small projects as I learn more about this space :) Check them out on 
 
 **[Visit the homepage](https://ivankaijuntse.github.io/)**
 
+Contact: [ivan.kj.tse@gmail.com](mailto:ivan.kj.tse@gmail.com)
+
 This repository is the source for that homepage: a small static site
 that lists my projects, each of which lives in its own repository and
 runs in the browser.
