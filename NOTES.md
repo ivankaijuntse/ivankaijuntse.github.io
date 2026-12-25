@@ -8,6 +8,17 @@ Read [AGENTS.md](AGENTS.md) for the shared Codex and Claude Code workflow.
 Add the newest entry first. Record each action, its reason, affected files, checks
 and any remaining work. Keep the reference sections below current.
 
+- **2026-12-25** — Added contact info (agent-board #537, owner
+  dispatch): a Contact section (`#contact`, with matching nav link)
+  at the end of `index.html` giving
+  [ivan.kj.tse@gmail.com](mailto:ivan.kj.tse@gmail.com) as a mailto
+  link, a `.contact-desc` rule in `style.css`, and the same contact
+  line in `README.md`. `scripts/check-site.mjs` now skips `mailto:`
+  links instead of treating them as local files. Checked:
+  `node scripts/check-site.mjs` passes locally (9 live links OK); CI
+  `Link and HTML check` on the PR; live verification pending merge
+  (integrator review/merge).
+
 - **2026-12-23** — Added Chronic Disease Index as a project card in
   `index.html` under Projects (not Projects+; agent-board #389, owner
   dispatch): link `/chronic-disease-index/`, description "Interactive
@@ -162,7 +173,7 @@ and any remaining work. Keep the reference sections below current.
 
 | File | What to look for |
 |---|---|
-| `index.html` | Site name linking home, navigation, Projects and Projects+ sections, project card template, future section template and GitHub footer. |
+| `index.html` | Site name linking home, navigation, Projects, Projects+ and Contact sections, project card template, future section template and GitHub footer. |
 | `style.css` | Theme tokens on `:root`, system dark mode via `prefers-color-scheme`, shared `.wrap`, responsive grid and card interactions. |
 | `favicon.svg` | Owner-picked B3-02 "roots and branches" logo (2026-12-19): branches above a ground line mirrored by roots below, on cream. Used for the tab/bookmarks and at 32 × 32 in the header. |
 | `images/arbor.svg` | Standalone copy of the tree from Arbor's inline favicon. Keep the dark tree (`#1c1916`) and light background (`#f5f0e6`) in sync with the app. |
